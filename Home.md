@@ -1,6 +1,6 @@
 Turbo Data Miner is a [Burp Suite Extension](https://portswigger.net/bappstore/84350b8f090a4388a9d12cca141f201b), which
-adds a new tab `Turbo Miner` to Burp Suite's UI as well as a new entry `Turbo Data Miner`
-to Burp Suite's `Extensions` context menu entry.
+adds a new tab `Turbo Miner` to Burp Suite's UI as well as a new entry `Turbo Data Miner` to Burp Suite's
+`Extensions` context menu entry (see [Context Menu Analyzers](Context-Menu-Analyzers)).
 
 Within the `Turbo Miner` tab, Turbo Data Miner provides a basic Python IDE to efficiently and dynamically accomplish
 different types of intelligence objectives. In general, Turbo Data Miner divides the Python scripts into the following
