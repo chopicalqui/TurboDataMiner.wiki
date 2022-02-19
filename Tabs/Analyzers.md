@@ -5,7 +5,7 @@ spreadsheet application for further (statistical) analyses.
   
 In this tab, we will find the following four analyzer plugins to extract and to display information in a 
 structured way:
-- [Proxy History Analyzers](Proxy-History-Analyzers.md)
-- [Site Map Analyzers](Site-Map-Analyzers.md)
-- [Context Menu Analyzers](Context-Menu-Analyzers.md)
-- [HTTP Listener Analyzers](HTTP-Listener-Analyers.md)
+* [Proxy History Analyzers](Tabs/Analyzers/Proxy-History-Analyzers)
+* [Site Map Analyzers](Tabs/Analyzers/Site-Map-Analyzers)
+* [Context Menu Analyzers](Tabs/Analyzers/Context-Menu-Analyzers)
+* [HTTP Listener Analyzers](Tabs/Analyzers/HTTP-Listener-Analyers)
