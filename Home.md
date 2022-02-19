@@ -6,9 +6,9 @@ Within the `Turbo Miner` tab, Turbo Data Miner provides a basic Python IDE to ef
 different types of intelligence objectives. In general, Turbo Data Miner divides the Python scripts into the following
 categories, which are available in subtabs of the same name:
 
-* [Analyzers](Tabs/Analyzers)
-* [Modifiers](Tabs/Modifiers)
-* [Others](Tabs/Others)
+* [Analyzers](Analyzers)
+* [Modifiers](Modifiers)
+* [Others](Others)
 
 For a quick introduction on how to use Turbo Data Miner, refer to Turbo Data Miner's
 [readme file](https://github.com/chopicalqui/TurboDataMiner).
