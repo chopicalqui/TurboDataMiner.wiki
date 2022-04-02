@@ -13,4 +13,4 @@ scripts into the following categories, which are available in subtabs of the sam
 For a quick introduction on how to use Turbo Data Miner, refer to Turbo Data Miner's
 [readme file](https://github.com/chopicalqui/TurboDataMiner).
 
-[[https://github.com/chopicalqui/TurboDataMiner/blob/master/example.png|alt=Turbo Data Miner's UI]]
+[[https://github.com/chopicalqui/TurboDataMiner/blob/master/media/example.png|alt=Turbo Data Miner's UI]]

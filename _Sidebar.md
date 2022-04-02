@@ -10,4 +10,5 @@
     * [Proxy Listener Modifiers](Proxy-Listener-Modifiers)
   * [Others](Others)
     * [Custom Message Editors](Custom-Message-Editors)
+    * [Custom-Scanner-Checks](Custom-Scanner-Checks)
   * [About](About)

@@ -1,7 +1,9 @@
-This tab implements the interface `IMessageEditorTab` of the 
-[Burp Suite Extender API](https://portswigger.net/Burp/extender/api/index.html). Use it to implement an encoder 
-and decoder tab, which is automatically added to each message editor. Your Python script must implement the following 
-three methods; for more information refer to the `IMessageEditorTab` specification.
+This tab implements the interface [IMessageEditorTab](https://portswigger.net/burp/extender/api/burp/imessageeditortab.html)
+of the [Burp Suite Extender API](https://portswigger.net/Burp/extender/api/index.html). We can use it to create our
+own custom tabs within HTTP message editors.
+
+Our Python script must implement the following three methods; for more information refer to the
+[IMessageEditorTab](https://portswigger.net/burp/extender/api/burp/imessageeditortab.html) specification.
 
     def is_enabled(content, is_request, session):
         """
@@ -15,7 +17,7 @@ three methods; for more information refer to the `IMessageEditorTab` specificati
         :param session (dict): The dictionary allows storing information accross method calls.
         :return (bool) If the custom tab is able to handle the specified message, and so will be displayed within the 
         editor. Otherwise, the tab will be hidden while this message is displayed.
-	    """
+        """
         result = True
         # todo: implement code
         return result
@@ -49,7 +51,8 @@ three methods; for more information refer to the `IMessageEditorTab` specificati
         # todo: encode contents
         return result
 
-**Note:** The last parameter `session` is of type dictionary and can be used to store information across methods. 
-The parameter `header` is of type list and can be used to specify column header names in the JTable component, 
-which is part of the `IMessageEditorTab`. The parameter `rows` is a two-dimensional list, which can be used to add 
-rows to the JTable component. For more information refer to the table in the next section.
+**Note:** The last parameter `session` is of type `dict` and can be used to store information across methods. 
+The parameter `header` is of type list and can be used to specify column header names in the `JTable`
+component, which is part of the [IMessageEditorTab](https://portswigger.net/burp/extender/api/burp/imessageeditortab.html).
+The parameter `rows` is a two-dimensional list, which can be used to add rows to the `JTable` component. For more
+information refer to the table in the next section.
