@@ -9,6 +9,6 @@
     * [HTTP Listener Modifiers](HTTP-Listener-Modifiers)
     * [Proxy Listener Modifiers](Proxy-Listener-Modifiers)
   * [Others](Others)
+    * [Custom Scanner Checks](Custom-Scanner-Checks)
     * [Custom Message Editors](Custom-Message-Editors)
-    * [Custom-Scanner-Checks](Custom-Scanner-Checks)
   * [About](About)
